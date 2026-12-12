@@ -1,1 +1,7 @@
-# japan-study-journal-question-images
+# 留日手记题图仓库
+
+本仓库存放 [留日手记](https://github.com/Zhang-HL-1/japan-study-journal) 大阪大学、东京大学逐题练习在 GitHub Pages 上使用的 PNG 裁图。逐题清单、知识点、难度、生成脚本和原始裁图继续由主仓库管理。整卷 PDF 仍在 `japan-study-journal-papers-1` 和 `japan-study-journal-papers-2`。
+
+图片字节与主仓库一致，相对路径沿用 `assets/question-bank/<卷 ID>/<题图>.png`。初始导出来自主仓库的 `cd96e1269553e7081d0d70889c1464a282d559dd`。`asset-sha256.json` 列出当前发布的 PNG 及其 SHA-256。
+
+改动题图时，先发布对应 PNG 和哈希清单，再更新主仓库部署。保留已发布的路径。
